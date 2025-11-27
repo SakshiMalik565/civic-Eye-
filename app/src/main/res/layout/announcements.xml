@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8F8F8"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Announcements"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Filter Chips -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="All" android:background="#2979FF" android:textColor="#FFFFFF" android:layout_marginEnd="8dp"/>
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="City Updates" android:background="#ECECEC" android:textColor="#888888" android:layout_marginEnd="8dp"/>
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Events" android:background="#ECECEC" android:textColor="#888888" android:layout_marginEnd="8dp"/>
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="More" android:background="#ECECEC" android:textColor="#888888"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Announcements List -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <include layout="@layout/announcement_card"/>
+        <include layout="@layout/announcement_card"/>
+        <include layout="@layout/announcement_card"/>
+    </LinearLayout>
+
+</LinearLayout> 

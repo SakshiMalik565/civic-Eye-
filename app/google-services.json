@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "849596152813",
+    "project_id": "civiceye-f48bb",
+    "storage_bucket": "civiceye-f48bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849596152813:android:e4f4a13bd3f8fa1bd405e4",
+        "android_client_info": {
+          "package_name": "com.urbanfixers.civiceye"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnAAc3IldKUSdPhNbtKATB4JFwZopFR0s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
